@@ -50,7 +50,8 @@
 <p>
 <a href="https://github.com/jax-ml/jax/pull/42190">#42190</a> ·
 <a href="https://github.com/jax-ml/jax/pull/42063">#42063</a> ·
-<a href="https://github.com/jax-ml/jax/pull/41247">#41247</a>
+<a href="https://github.com/jax-ml/jax/pull/41247">#41247</a> .
+<a href="https://github.com/jax-ml/jax/pull/43027">#43027</a> 
 </p>
 
 <br>
