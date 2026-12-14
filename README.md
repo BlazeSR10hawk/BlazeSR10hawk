@@ -35,7 +35,8 @@
 <a href="https://github.com/huggingface/transformers/pull/50856">#50856</a> .
 <a href="https://github.com/huggingface/transformers/pull/50883">#50883</a> .
 <a href="https://github.com/huggingface/transformers/pull/50415">#50415</a> .
-<a href="https://github.com/huggingface/transformers/pull/50754">#50754</a>
+<a href="https://github.com/huggingface/transformers/pull/50754">#50754</a> .
+<a href="https://github.com/huggingface/transformers/pull/51497">#51497</a>
 
 
 
