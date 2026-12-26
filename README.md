@@ -72,7 +72,7 @@
 
 <br>
 <p>
-  <b>DeepMind · Formal Conjectures</b>
+  <b>DeepMind · GBench</b>
 </p>
 <p>
 <a href="https://github.com/google-deepmind/gbench/pull/222">#222</a> ·
